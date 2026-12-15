@@ -1,0 +1,104 @@
+Package: com.caishenjiaoben.shadow-pin
+Version: 1.0
+Architecture: all
+Maintainer: caishenjiaoben <caishenjiaoben@users.noreply.github.com>
+Installed-Size: 1
+Section: System
+Priority: optional
+Description: Keep HookKit at 2.2.5-1 for Shadow 3.7.6
+ This package drops an APT preferences file that pins
+ me.jjolano.fmwk.hookkit to 2.2.5-1, the version whose Provides
+ satisfies Shadow's me.jjolano.hkmodule.substrate dependency.
+Filename: com.caishenjiaoben.shadow-pin_1.0_all.deb
+Size: 804
+MD5sum: 2ac1c3ea2cf6ace3fe489eb33eab1f7e
+SHA256: 798bdfc64115a80dd9140b7730b016799114c54ee1be60c79ddc743e8c3a2814
+
+Package: com.opa334.altlist
+Name: AltList
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
+Depends: firmware (>=7.0)
+Description: A modern AppList alternative
+Maintainer: opa334
+Author: opa334
+Section: System
+Tag: role::developer
+Architecture: iphoneos-arm
+Version: 1.0.11
+Installed-Size: 388
+Filename: com.opa334.altlist_1.0.11_iphoneos-arm.deb
+Size: 47100
+MD5sum: e3ed39c53a748c154fc1151ae181bb52
+SHA256: c2299f0ee65bfb25c4549ec3f24594b035a7cdab364dbfffbf632d67e723b75f
+
+Package: com.opa334.libsandy
+Name: libSandy
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
+Description: Securely extend the sandbox of system processes and user applications
+Maintainer: opa334
+Author: opa334
+Section: System
+Tag: role::developer
+Architecture: iphoneos-arm
+Version: 1.1.6-4
+Installed-Size: 468
+Filename: com.opa334.libsandy_1.1.6-4_iphoneos-arm.deb
+Size: 28214
+MD5sum: 836fea66e87b9b074a655ad7c3ac3dc3
+SHA256: e7061b6a8be4d3252c298d0ef72ceee491035897f77193cdda61d7cd0894ae6c
+
+Package: me.jjolano.fmwk.hookkit
+Name: HookKit Framework
+Depends: firmware (>= 9.0)
+Conflicts: me.jjolano.hkmodule.dobby, me.jjolano.hkmodule.ellekit, me.jjolano.hkmodule.fishhook, me.jjolano.hkmodule.libhooker, me.jjolano.hkmodule.substitute, me.jjolano.hkmodule.substrate
+Replaces: me.jjolano.hkmodule.dobby, me.jjolano.hkmodule.ellekit, me.jjolano.hkmodule.fishhook, me.jjolano.hkmodule.libhooker, me.jjolano.hkmodule.substitute, me.jjolano.hkmodule.substrate
+Provides: me.jjolano.hkmodule.dobby, me.jjolano.hkmodule.ellekit, me.jjolano.hkmodule.fishhook, me.jjolano.hkmodule.libhooker, me.jjolano.hkmodule.substitute, me.jjolano.hkmodule.substrate
+Description: An iOS developer framework for unified hooking methods.
+Maintainer: jjolano
+Author: jjolano
+Section: Development
+Tag: role::developer
+Architecture: iphoneos-arm
+Version: 2.2.5-1
+Installed-Size: 18188
+Filename: me.jjolano.fmwk.hookkit_2.2.5-1_iphoneos-arm.deb
+Size: 2142574
+MD5sum: 67526a64680e812cb7da1f69f440938a
+SHA256: b01585687710e8fd566bdd26ecfbb01ec749c491d3aed4cdb652c74486e1574f
+
+Package: me.jjolano.fmwk.rootbridge
+Name: RootBridge Framework
+Depends: firmware (>= 8.0)
+Description: An iOS developer framework for rootless tweak development.
+Maintainer: jjolano
+Author: jjolano
+Section: Development
+Tag: role::developer
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 280
+Filename: me.jjolano.fmwk.rootbridge_1.0.1_iphoneos-arm.deb
+Size: 6210
+MD5sum: 150802162bcddc4d156cdbd8f7691851
+SHA256: 1c8f05e29917eddac64262606d2f2b20d4d1cd985232dee93d5ac25cd2554407
+
+Package: me.jjolano.shadow
+Name: Shadow
+Pre-Depends: dpkg
+Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge, com.caishenjiaoben.shadow-pin
+Suggests: com.ps.injectionfoundation
+Recommends: mobilesubstrate, preferenceloader, me.jjolano.hkmodule.fishhook
+Provides: me.jjolano.shadow.beta
+Replaces: me.jjolano.shadow.beta
+Conflicts: me.jjolano.shadow.beta, me.jjolano.shadow.legacy
+Description: A modern jailbreak detection bypass.
+Maintainer: jjolano
+Author: jjolano
+Section: System
+Architecture: iphoneos-arm
+Version: 3.7.6-1
+Installed-Size: 1428
+Filename: me.jjolano.shadow_3.7.6-1_iphoneos-arm.deb
+Size: 164900
+MD5sum: dea420dcc0a9b16c47c4a4cc56a86e74
+SHA256: bcb34dc4230fb9d2f1f83831113ab40373d12a878dac7a97d465149f24a2788f
