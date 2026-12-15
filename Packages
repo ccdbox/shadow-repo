@@ -11,8 +11,8 @@ Description: Keep HookKit at 2.2.5-1 for Shadow 3.7.6
  satisfies Shadow's me.jjolano.hkmodule.substrate dependency.
 Filename: com.caishenjiaoben.shadow-pin_1.0_all.deb
 Size: 804
-MD5sum: c49ca2a8ca544e2c97f0991cdf166efd
-SHA256: cfdd1baac65d92ef2f5151ee8c8220fbeaa929080d5f581d5cf758748fe58bba
+MD5sum: e9143f43fd202e62a96b6cb64228e7e0
+SHA256: 1fa1a6bb55a0ffb31eea6053868c9c979e76747bb9e9603277e9fe238581b146
 
 Package: com.opa334.altlist
 Name: AltList
@@ -100,5 +100,5 @@ Version: 3.7.6-1
 Installed-Size: 1428
 Filename: me.jjolano.shadow_3.7.6-1_iphoneos-arm.deb
 Size: 164908
-MD5sum: f64637ab3e40d84e5cb0dea4b8dc7d30
-SHA256: 4c0d47a58fea3cb3b5aca5448193b850ad3d41f5c3d2cf2ecf5170a7d7a0b178
+MD5sum: 9f73e5835c496b196bfde01b7bc834bb
+SHA256: 6cca27f1e46dc9a46e6d6c619b1d95bb7d0ac459af2cc4512876ff114a2ff054

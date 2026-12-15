@@ -1,0 +1,15 @@
+Architectures: iphoneos-arm
+Codename: ios
+Components: main
+Date: Tue, 15 Dec 2026 08:51:59 GMT
+Description: personal Sileo repo for Shadow and its dependencies
+Label: shadow-repo
+Origin: caishenjiaoben
+Suite: stable
+Version: 1.0
+MD5Sum:
+ 2a4033ecf3c492e08fbd08f07faa8b39 4014 Packages
+ de9a2445a793316bef525672bda54484 1422 Packages.gz
+SHA256:
+ 726afca31a40b801229b9bc3a4c966f0bce2afbf685042c8fc277c149e1975f7 4014 Packages
+ e1ca6d50fe364c3c9582fd37126141e2ec530b55e0615709cd5dcdd2a8fa2c9c 1422 Packages.gz
