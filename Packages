@@ -11,8 +11,8 @@ Description: Keep HookKit at 2.2.5-1 for Shadow 3.7.6
  satisfies Shadow's me.jjolano.hkmodule.substrate dependency.
 Filename: com.caishenjiaoben.shadow-pin_1.0_all.deb
 Size: 804
-MD5sum: 2ac1c3ea2cf6ace3fe489eb33eab1f7e
-SHA256: 798bdfc64115a80dd9140b7730b016799114c54ee1be60c79ddc743e8c3a2814
+MD5sum: 33026cc96042a96776d73627dc2b29aa
+SHA256: d2647976ae5a0af5af7fb7b8b226d228f0027a8019095abf189aed0f10b88e04
 
 Package: com.opa334.altlist
 Name: AltList
@@ -85,7 +85,7 @@ SHA256: 1c8f05e29917eddac64262606d2f2b20d4d1cd985232dee93d5ac25cd2554407
 Package: me.jjolano.shadow
 Name: Shadow
 Pre-Depends: dpkg
-Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit, me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge, com.caishenjiaoben.shadow-pin
+Depends: firmware (>= 8.0), com.opa334.altlist, com.opa334.libsandy, me.jjolano.fmwk.hookkit (= 2.2.5-1), me.jjolano.hkmodule.substrate, me.jjolano.fmwk.rootbridge, com.caishenjiaoben.shadow-pin
 Suggests: com.ps.injectionfoundation
 Recommends: mobilesubstrate, preferenceloader, me.jjolano.hkmodule.fishhook
 Provides: me.jjolano.shadow.beta
@@ -99,6 +99,6 @@ Architecture: iphoneos-arm
 Version: 3.7.6-1
 Installed-Size: 1428
 Filename: me.jjolano.shadow_3.7.6-1_iphoneos-arm.deb
-Size: 164900
-MD5sum: dea420dcc0a9b16c47c4a4cc56a86e74
-SHA256: bcb34dc4230fb9d2f1f83831113ab40373d12a878dac7a97d465149f24a2788f
+Size: 164908
+MD5sum: f48ea8e583f1de16f3e7fc86aed69f7a
+SHA256: 229679e11589e3130fe11dae58e4669114cccb49fca2f7b4a9625462eea029d2
